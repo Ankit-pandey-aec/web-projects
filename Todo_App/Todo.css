@@ -1,0 +1,31 @@
+.heading{
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: larger;
+  text-transform: uppercase;
+}
+#todo-item , #todo-date{
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 5px 3px;
+  cursor: pointer;
+}
+.button {
+  padding: 10px 5px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+#add-btn{background-color: forestgreen;}
+#delete-btn{background-color: rgb(81, 7, 7);}
+.grid-container{
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  justify-content: center;
+  align-items: center;
+  column-gap: 10px;
+  row-gap: 5px;
+  margin-top: 5px;
+  grid-auto-rows: minmax(20px, auto);
+}

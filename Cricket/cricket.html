@@ -1,0 +1,91 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="cricket.css">
+  
+  <script src="cricket.js" defer></script>
+
+<link rel="stylesheet" 
+href="https://fonts.googleapis.com
+/css2?family=Material+Symbols+Outlined:opsz,
+wght,FILL,GRAD@20..48,100..700,0..1,
+-50..200&icon_names=refresh" />
+
+  <title>Cricket Game</title>
+</head>
+
+<body>
+
+  <h1>Bat Ball & Stump Game🏏</h1>
+
+  <button
+    class="choice-button"
+    onclick="
+      let computerChoice = computerChoiceGenerator();
+      let finalResult = getResult('Bat', computerChoice);
+      displayResult('Bat', computerChoice, finalResult);
+    "
+  >
+    <img
+      src="images/bat.jpg"
+      class="chice-image"
+      alt="Bat image"
+    >
+  </button>
+
+  <button
+    class="choice-button"
+    onclick="
+      computerChoice = computerChoiceGenerator();
+      finalResult = getResult('Ball', computerChoice);
+      displayResult('Ball', computerChoice, finalResult);
+    "
+  >
+    <img
+      src="images/ball.jpg"
+      class="chice-image"
+      alt="Ball image"
+    >
+  </button>
+
+  <button
+    class="choice-button"
+    onclick="
+      computerChoice = computerChoiceGenerator();
+      finalResult = getResult('Stump', computerChoice);
+      displayResult('Stump', computerChoice, finalResult);
+    "
+  >
+    <img
+      src="images/stump.jpg"
+      class="chice-image"
+      alt="Stump image"
+    >
+  </button>
+
+  <button class="reset-button"
+    onclick="
+      localStorage.clear();
+      updatescoreBoard();
+      displayResult();
+    "
+  >
+    <span class="material-symbols-outlined">
+      refresh
+    </span>
+    Reset
+  </button>
+
+  <div id="final-score" class="result-board"></div>
+
+  <div id="user-move" class="result-board"></div>
+
+  <div id="computer-move" class="result-board"></div>
+
+  <div id="final-result" class="result-board"></div>
+
+</body>
+
+</html>
