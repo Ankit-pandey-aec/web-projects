@@ -48,11 +48,12 @@ h1{
 }
 .msg {
   margin: 1.5rem 1rem;
+  font-size: larger;
 }
  button {
   display: block;
   margin: 0 auto;
-  padding: 0.5rem 2rem;
+  padding: 0.5rem 3rem;
   border: 2px solid rgb(183, 64, 18);
   background-color: #C45BAA;
   color: white;
