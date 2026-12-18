@@ -1,0 +1,153 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+.header_container{
+   height: 80px;
+   width: 100%;
+   background-color: #ffffff; 
+   display: flex;
+   justify-content: space-evenly;
+   border-bottom: 5px rgb(250, 249, 249) solid;
+   margin-bottom: 15px;
+}
+.logo_container{
+    margin-left: 2%;
+    display: flex;
+    align-items: center;
+}
+.nav_container{
+    width: 563px;
+    min-width: 430px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav_container a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: #282c3f;
+    font-weight: 700;
+    text-transform: uppercase;
+    height: 100%;
+    box-sizing: border-box;
+    border-bottom: 3px solid #ffffff;
+    transition: left .2s ease-out, width .2s ease-out;
+}
+.nav_container a:hover{
+    border-bottom:3px solid #ff3f6c;
+}
+.nav_container a sup{
+    width: 25.863px;
+    height: 12px;
+    color: #ff3f6c;
+    font-size: 10px;
+    font-weight: 600;
+    margin-left: 5px;
+    margin-bottom: 10px;
+}
+.search_bar{
+    width: 487px;
+    display: flex;
+    align-items: center;
+}
+.search_logo{
+    height: 40px;
+    width: 40px;
+    padding: 8px 0 2px 10px;
+    background-color: #f5f5f6;
+    box-sizing: border-box;
+    border-radius: 4px 0 0 4px;
+}
+.search_bar input{
+    display: inline-block;
+    font-size: 14px;
+    height: 40px;
+    line-height: 24px;
+    color: #696e79;
+    box-sizing: border-box;
+    padding:10px 10px 15px;
+    border: 1px solid #f5f5f6;
+    border-radius: 0 4px 4px 0;
+    border-left: 0;
+    background: #f5f5f6;
+    width: 95%;
+}
+
+.action_container{
+    width: 194px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.action_items a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    text-transform: capitalize;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 6px;
+    text-decoration: none;
+    color: black;
+    height: 35px;
+}
+
+
+
+.footer_container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0px 40px 0px;
+    background: #FAFBFC;
+}
+.shop_links{
+    display: flex;
+    flex-direction: column;
+    width: 155px;
+    padding-right: 20px;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.footer_heading {
+    display: block;
+    margin: 12px 0px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #282c3f;
+}
+.footer_link{
+    color: #696b79;
+    display: block;
+    font-size: 15px;
+    text-decoration: none;
+    padding-bottom: 5px;
+    cursor: pointer;
+    line-height: normal;
+    text-transform: capitalize;
+}
+.app_experience_images{
+    margin: 13px 10px 0px 0px;
+}
+.footer_logo {
+    margin-right: 15px;
+}
+
+.promise_original{
+    margin: 15px 0px 30px 0px;
+    display: flex;
+    align-items: center;
+
+}
+.promise_text {
+    height: 50px;
+    width: 246px;
+}

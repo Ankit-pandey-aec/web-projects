@@ -1,4 +1,4 @@
-let todoList = JSON.parse(localStorage.getItem('todo'));
+let todoList = JSON.parse(localStorage.getItem("todo")) || [];
 
 displayTodo();
 function addTodo() {
@@ -6,8 +6,11 @@ function addTodo() {
   let dateElement = document.querySelector("#todo-date");
   let itemValue = itemElement.value;
   let dateValue = formatDateDisplay(dateElement.value);
+  if (!(itemValue || dateValue)) {
+    return;
+  }
   todoList.push({ item: itemValue, dueDate: dateValue });
-  localStorage.setItem('todo', JSON.stringify(todoList));
+  localStorage.setItem("todo", JSON.stringify(todoList));
   itemElement.value = "";
   dateElement.value = "";
   displayTodo();
@@ -27,6 +30,7 @@ function displayTodo() {
   }
   displayElement.innerHTML = newHtml;
 }
+
 function formatDateDisplay(dateString) {
   if (!dateString) return;
   let [year, month, date] = dateString.split("-");
