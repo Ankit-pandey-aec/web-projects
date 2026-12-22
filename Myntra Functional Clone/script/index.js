@@ -1,14 +1,19 @@
 let bagItems;
 onLoad();
-function onLoad(){
-  let bagItemsStr = localStorage.getItem('bagItems');
+window.addEventListener("pageshow", (evt) => {
+  if (evt.persisted) {
+    window.location.reload();
+  }
+});
+function onLoad() {
+  let bagItemsStr = localStorage.getItem("bagItems");
   bagItems = bagItemsStr ? JSON.parse(bagItemsStr) : [];
   displayItemsOnHomePage();
   displayBagIcon();
 }
 function addToBag(itemId) {
   bagItems.push(itemId);
-  localStorage.setItem('bagItems' , JSON.stringify(bagItems));
+  localStorage.setItem("bagItems", JSON.stringify(bagItems));
   displayBagIcon();
 }
 
@@ -16,7 +21,7 @@ function displayBagIcon() {
   let bagIconEle = document.querySelector(".bag-item-count");
   let count = bagItems.length;
   if (count > 0) {
-    bagIconEle.style.visibility = 'visible';
+    bagIconEle.style.visibility = "visible";
     bagIconEle.innerText = bagItems.length;
   } else {
     bagIconEle.style.visibility = "hidden";
@@ -24,7 +29,7 @@ function displayBagIcon() {
 }
 function displayItemsOnHomePage() {
   let itemsContainerEle = document.querySelector(".items-container");
-  if(!itemsContainerEle){
+  if (!itemsContainerEle) {
     return;
   }
   let innerHtml = "";
