@@ -49,8 +49,19 @@ function checkWinner() {
 
 function displayResult(winner) {
   let msgContainer = document.createElement("div");
+  let message;
+  if(winner == "X"){
+    msgContainer.style.color = "#C33149";
+    message = "Congratulations, the winner is Player 'X'";
+  }else if(winner == "0"){
+    msgContainer.style.color = "#A42CD6";
+    message = "Congratulations, the winner is Player '0'"; 
+  }else {
+    msgContainer.style.color = "#FDE74C";
+    message = "The game is a draw";
+  }
   msgContainer.innerHTML = `
-    <p class="msg">Winner: ${winner}</p>
+    <p class="msg">${message}</p>
     <button id="new-game-btn" onclick="window.location.reload();">New Game</button>
   `;
   //Here the page is reloaded on the button click. we can also initialize all the values.
